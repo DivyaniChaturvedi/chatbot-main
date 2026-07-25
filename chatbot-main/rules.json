@@ -1,0 +1,139 @@
+{
+  "intents": [
+    {
+      "intent": "greeting",
+      "patterns": [
+        "(?i)^hi(ya)?$",
+        "(?i)^hello( there)?$",
+        "(?i)^hey( there)?$",
+        "(?i)^greetings$",
+        "(?i)^good (morning|afternoon|evening)$"
+      ],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hi there! What can I do for you?",
+        "Greetings! How may I assist you today?",
+        "Hey! Ready to chat?"
+      ]
+    },
+    {
+      "intent": "help",
+      "patterns": [
+        "(?i)\\bhelp\\b",
+        "(?i)what can you do",
+        "(?i)how (do I|to) use you",
+        "(?i)commands"
+      ],
+      "responses": [
+        "I am a rule-based chatbot. You can greet me, ask me about myself, ask for a joke, or ask domain questions about Python and coding. Type '/exit' or 'bye' to quit.",
+        "Here is what I can do:\n1. Greet you and engage in small talk ('how are you', 'tell me a joke').\n2. Answer questions about Python & coding from my knowledge base (e.g., 'What is Python?').\n3. Log our conversation. Type your questions directly into the console!"
+      ]
+    },
+    {
+      "intent": "how_are_you",
+      "patterns": [
+        "(?i)how are you",
+        "(?i)how's it going",
+        "(?i)how do you do",
+        "(?i)are you doing (well|okay)"
+      ],
+      "responses": [
+        "I'm just a bundle of code, but I'm functioning perfectly! How are you?",
+        "Doing great, thank you! Ready to answer your questions.",
+        "I don't have feelings, but my CPU is running smoothly. Thanks for asking!"
+      ]
+    },
+    {
+      "intent": "identity",
+      "patterns": [
+        "(?i)who are you",
+        "(?i)what is your name",
+        "(?i)what are you",
+        "(?i)identify yourself"
+      ],
+      "responses": [
+        "I am a Simple Rule-Based Chatbot powered by regex pattern matching.",
+        "My name is RuleBot! A friendly Python chatbot.",
+        "I'm your friendly neighborhood rule-based assistant."
+      ]
+    },
+    {
+      "intent": "joke",
+      "patterns": [
+        "(?i)tell me a joke",
+        "(?i)make me laugh",
+        "(?i)joke please",
+        "(?i)know any jokes"
+      ],
+      "responses": [
+        "Why do programmers wear glasses? Because they can't C#!",
+        "How many programmers does it take to change a light bulb? None, that's a hardware problem.",
+        "There are 10 types of people in the world: those who understand binary, and those who don't.",
+        "What is a programmer's favorite hangout place? Foo Bar!"
+      ]
+    },
+    {
+      "intent": "gratitude",
+      "patterns": [
+        "(?i)\\bthank(s| you)\\b",
+        "(?i)appreciate it",
+        "(?i)thanks a lot"
+      ],
+      "responses": [
+        "You're very welcome!",
+        "Anytime! Glad I could help.",
+        "My pleasure!",
+        "Happy to help!"
+      ]
+    },
+    {
+      "intent": "goodbye",
+      "patterns": [
+        "(?i)^bye( bye)?$",
+        "(?i)^goodbye$",
+        "(?i)^see you( later)?$",
+        "(?i)^exit$",
+        "(?i)^quit$"
+      ],
+      "responses": [
+        "Goodbye! Have a great day!",
+        "Bye! Feel free to chat again anytime.",
+        "See you later! Happy coding!",
+        "Farewell!"
+      ]
+    }
+  ],
+  "knowledge_base": [
+    {
+      "keywords": ["python", "what is python"],
+      "question": "What is Python?",
+      "answer": "Python is a high-level, interpreted programming language known for its readability, simple syntax, and versatility. It supports multiple programming paradigms (procedural, object-oriented, functional) and has a massive ecosystem of libraries."
+    },
+    {
+      "keywords": ["install", "pip", "dependencies", "libraries"],
+      "question": "How to install dependencies in Python?",
+      "answer": "You can install packages using 'pip', the package installer for Python. For example, run 'pip install package_name' in your command line, or use a 'requirements.txt' file with 'pip install -r requirements.txt'."
+    },
+    {
+      "keywords": ["pattern matching", "regex", "regular expression"],
+      "question": "What is pattern matching / regex?",
+      "answer": "Pattern matching in programming checks a sequence of tokens for the presence of the constituents of some pattern. Regular Expressions (regex) are strings that define search patterns, commonly used for find-and-replace operations or input validation."
+    },
+    {
+      "keywords": ["rule-based chatbot", "rule based chatbot", "chatterbot", "aiml"],
+      "question": "What is a rule-based chatbot?",
+      "answer": "A rule-based chatbot uses pre-defined rules, regular expressions, or templates to map user input patterns to specific responses. Unlike AI-based bots, they cannot understand context outside their pre-coded instructions."
+    },
+    {
+      "keywords": ["run", "execute", "how to run"],
+      "question": "How do I run this chatbot?",
+      "answer": "To run this chatbot, make sure Python is installed and run 'python chatbot.py' in your console/terminal."
+    }
+  ],
+  "default_responses": [
+    "I'm not sure I understand that. Can you rephrase?",
+    "Hmm, that's outside my knowledge base. Try asking something else, or type 'help' for things I can do.",
+    "I didn't quite catch that. Could you ask in a different way?",
+    "Sorry, my rules didn't match that query. Type 'help' to see my capabilities."
+  ]
+}
